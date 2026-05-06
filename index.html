@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Miko Hart</title>
+  <meta name="description" content="Miko Hart. Visual artist and photographer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="name" href="#home">Miko Hart</a>
+    <nav>
+      <a href="#works">Works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <p class="eyebrow">Visual Artist / Photographer</p>
+      <h1>Studies of space, surface, memory, and the built environment.</h1>
+    </section>
+
+    <section id="works" class="works">
+      <div class="section-title">
+        <h2>Selected Works</h2>
+        <p>Replace these placeholders with your own images and project text.</p>
+      </div>
+
+      <article class="project">
+        <div class="image-placeholder">Image 01</div>
+        <div class="project-info">
+          <h3>Project Title One</h3>
+          <p>2025. Photography / Installation.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="image-placeholder">Image 02</div>
+        <div class="project-info">
+          <h3>Project Title Two</h3>
+          <p>2024. Archival study / Mixed media.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="image-placeholder">Image 03</div>
+        <div class="project-info">
+          <h3>Project Title Three</h3>
+          <p>2024. Site-specific research.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>
+        Miko Hart is a visual artist working across photography, text, and spatial research.
+        The work considers how architecture, ordinary surfaces, and quiet urban fragments
+        register memory, absence, and systems of control.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:hello@mikohart.com">hello@mikohart.com</a></p>
+      <p><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Miko Hart</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
